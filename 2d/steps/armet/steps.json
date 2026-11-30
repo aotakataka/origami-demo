@@ -2,9 +2,10 @@
  "name": "armet",
  "meta": {
   "input": "展開図\\armet.opx",
-  "commit": "0908a14c4744e9f6b036ec601644b514374b07fe",
+  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
   "dirty": false,
   "model": 9,
+  "model_mode": "fixed",
   "rotate": 180,
   "fold_only": false
  },
@@ -67,8 +68,8 @@
   },
   {
    "n": 8,
-   "label": "山折り",
-   "text": "後ろの1つだけ、角に合わせて後ろへ折る。",
+   "label": "谷折り",
+   "text": "手前の1つだけ、上へ折り上げる。",
    "image": "08.png",
    "animation": "08.mp4",
    "duration": 1900
@@ -76,15 +77,15 @@
   {
    "n": 9,
    "label": "谷折り",
-   "text": "上へ折り上げる。",
+   "text": "折り目に合わせて折る。",
    "image": "09.png",
    "animation": "09.mp4",
    "duration": 1900
   },
   {
    "n": 10,
-   "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "label": "山折り",
+   "text": "角に合わせて後ろへ折る。",
    "image": "10.png",
    "animation": "10.mp4",
    "duration": 1900
@@ -97,7 +98,7 @@
   }
  ],
  "source": {
-  "commit": "0908a14c4744e9f6b036ec601644b514374b07fe",
+  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
   "modified": false
  }
 }

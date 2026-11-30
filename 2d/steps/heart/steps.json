@@ -2,25 +2,24 @@
  "name": "heart",
  "meta": {
   "input": "展開図\\heart.opx",
-  "commit": "0908a14c4744e9f6b036ec601644b514374b07fe",
+  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
   "dirty": false,
   "model": 2,
+  "model_mode": "fixed",
   "rotate": 0,
   "fold_only": false
  },
  "steps": [
   {
    "n": 1,
-   "label": "谷折り",
-   "text": "下へ折り下げる。",
-   "image": "01.png",
-   "animation": "01.mp4",
-   "duration": 1900
+   "label": "折り筋をつける",
+   "text": "半分に折って折り筋をつける。",
+   "image": "01.png"
   },
   {
    "n": 2,
    "label": "谷折り",
-   "text": "上へ折り上げる。",
+   "text": "下へ折り下げる。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
@@ -28,7 +27,7 @@
   {
    "n": 3,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "上へ折り上げる。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
@@ -43,8 +42,8 @@
   },
   {
    "n": 5,
-   "label": "山折り",
-   "text": "折り目に合わせて後ろへ折る。",
+   "label": "谷折り",
+   "text": "折り目に合わせて折る。",
    "image": "05.png",
    "animation": "05.mp4",
    "duration": 1900
@@ -60,7 +59,7 @@
   {
    "n": 7,
    "label": "山折り",
-   "text": "後ろへ折る。",
+   "text": "折り目に合わせて後ろへ折る。",
    "image": "07.png",
    "animation": "07.mp4",
    "duration": 1900
@@ -74,6 +73,14 @@
    "duration": 1900
   },
   {
+   "n": 9,
+   "label": "山折り",
+   "text": "後ろへ折る。",
+   "image": "09.png",
+   "animation": "09.mp4",
+   "duration": 1900
+  },
+  {
    "n": null,
    "label": "できあがり",
    "text": "できあがり",
@@ -81,7 +88,7 @@
   }
  ],
  "source": {
-  "commit": "0908a14c4744e9f6b036ec601644b514374b07fe",
+  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
   "modified": false
  }
 }

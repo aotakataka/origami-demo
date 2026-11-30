@@ -2,9 +2,10 @@
  "name": "fish",
  "meta": {
   "input": "展開図\\fish.opx",
-  "commit": "9e54d59be7fa1d10543cebf212e70a3d9ed59508",
+  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
   "dirty": false,
   "model": 1,
+  "model_mode": "fixed",
   "rotate": 0,
   "fold_only": false
  },
@@ -65,7 +66,7 @@
   }
  ],
  "source": {
-  "commit": "9e54d59be7fa1d10543cebf212e70a3d9ed59508",
+  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
   "modified": false
  }
 }

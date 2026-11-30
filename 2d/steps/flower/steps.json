@@ -2,9 +2,10 @@
  "name": "flower",
  "meta": {
   "input": "展開図\\flower.opx",
-  "commit": "0908a14c4744e9f6b036ec601644b514374b07fe",
+  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
   "dirty": false,
-  "model": null,
+  "model": 1,
+  "model_mode": "interactive",
   "rotate": 0,
   "fold_only": false
  },
@@ -41,7 +42,7 @@
   }
  ],
  "source": {
-  "commit": "0908a14c4744e9f6b036ec601644b514374b07fe",
+  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
   "modified": false
  }
 }
