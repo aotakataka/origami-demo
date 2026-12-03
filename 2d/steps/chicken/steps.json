@@ -2,8 +2,8 @@
  "name": "chicken",
  "meta": {
   "input": "展開図\\chicken.opx",
-  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
-  "dirty": false,
+  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
+  "dirty": true,
   "model": 2,
   "model_mode": "fixed",
   "rotate": 0,
@@ -80,7 +80,7 @@
   }
  ],
  "source": {
-  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
-  "modified": false
+  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
+  "modified": true
  }
 }

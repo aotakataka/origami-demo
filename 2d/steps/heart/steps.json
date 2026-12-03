@@ -2,8 +2,8 @@
  "name": "heart",
  "meta": {
   "input": "展開図\\heart.opx",
-  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
-  "dirty": false,
+  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
+  "dirty": true,
   "model": 2,
   "model_mode": "fixed",
   "rotate": 0,
@@ -19,7 +19,7 @@
   {
    "n": 2,
    "label": "谷折り",
-   "text": "下へ折り下げる。",
+   "text": "折り目に合わせて折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
@@ -88,7 +88,7 @@
   }
  ],
  "source": {
-  "commit": "a49e05d3b1032c475ddabd35b2ae13e1084969cd",
-  "modified": false
+  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
+  "modified": true
  }
 }
