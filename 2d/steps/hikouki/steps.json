@@ -2,8 +2,8 @@
  "name": "hikouki",
  "meta": {
   "input": "展開図\\hikouki.opx",
-  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
-  "dirty": false,
+  "commit": "9c6cd6b98369f8bdd6a93ee2d88d06a656521065",
+  "dirty": true,
   "model": 47,
   "model_mode": "fixed",
   "rotate": 0,
@@ -80,7 +80,7 @@
   }
  ],
  "source": {
-  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
-  "modified": false
+  "commit": "9c6cd6b98369f8bdd6a93ee2d88d06a656521065",
+  "modified": true
  }
 }
