@@ -2,8 +2,8 @@
  "name": "pig",
  "meta": {
   "input": "展開図\\pig.opx",
-  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
-  "dirty": true,
+  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
+  "dirty": false,
   "model": 1,
   "model_mode": "fixed",
   "rotate": 0,
@@ -48,7 +48,7 @@
   },
   {
    "n": 6,
-   "label": "袋折り（三角）",
+   "label": "つぶし折り（三角）",
    "text": "袋を開いて三角につぶす。裏側も同じように折る。",
    "image": "06.png",
    "animation": "06.mp4",
@@ -62,7 +62,7 @@
   },
   {
    "n": 8,
-   "label": "袋折り（三角）",
+   "label": "つぶし折り（三角）",
    "text": "袋を開いて三角につぶす。裏側も同じように折る。",
    "image": "08.png",
    "animation": "08.mp4",
@@ -116,7 +116,7 @@
   }
  ],
  "source": {
-  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
-  "modified": true
+  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
+  "modified": false
  }
 }

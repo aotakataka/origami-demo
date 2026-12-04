@@ -2,8 +2,8 @@
  "name": "yakko",
  "meta": {
   "input": "展開図\\yakko.opx",
-  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
-  "dirty": true,
+  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
+  "dirty": false,
   "model": 1,
   "model_mode": "interactive",
   "rotate": 180,
@@ -122,7 +122,7 @@
   },
   {
    "n": 15,
-   "label": "袋折り（両開き）",
+   "label": "つぶし折り（両開き）",
    "text": "袋を開いて上下につぶす。",
    "image": "15.png",
    "animation": "15.mp4",
@@ -130,7 +130,7 @@
   },
   {
    "n": 16,
-   "label": "袋折り（両開き）",
+   "label": "つぶし折り（両開き）",
    "text": "袋を開いて左右につぶす。",
    "image": "16.png",
    "animation": "16.mp4",
@@ -138,7 +138,7 @@
   },
   {
    "n": 17,
-   "label": "袋折り（両開き）",
+   "label": "つぶし折り（両開き）",
    "text": "袋を開いて上下につぶす。",
    "image": "17.png",
    "animation": "17.mp4",
@@ -152,7 +152,7 @@
   }
  ],
  "source": {
-  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
-  "modified": true
+  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
+  "modified": false
  }
 }
