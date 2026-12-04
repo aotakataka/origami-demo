@@ -2,8 +2,8 @@
  "name": "piano_3d",
  "meta": {
   "input": "完成形\\piano_3d.fold",
-  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
-  "dirty": true,
+  "commit": "cf57b4156bcf288093c1f29f5c9673db53713b9d",
+  "dirty": false,
   "model": 1,
   "model_mode": "interactive",
   "rotate": 0,
@@ -86,7 +86,7 @@
   }
  ],
  "source": {
-  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
-  "modified": true
+  "commit": "cf57b4156bcf288093c1f29f5c9673db53713b9d",
+  "modified": false
  }
 }
