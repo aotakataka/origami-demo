@@ -543,9 +543,16 @@ function activateTab(tab) {
   });
 }
 
+/* 一覧のタブを選ぶ。リロードしても同じタブを開けるように、3D なら URL を "#3d" にする */
+var LIST_3D_HASH = "#3d";
+function selectTab(tab) {
+  activateTab(tab);
+  history.replaceState(null, "", tab === "3d" ? LIST_3D_HASH : location.pathname + location.search);
+}
+
 document.getElementById("tabs").addEventListener("click", function (e) {
   var btn = e.target.closest(".tab-btn");
-  if (btn) activateTab(btn.dataset.tab);
+  if (btn) selectTab(btn.dataset.tab);
 });
 
 /* 左右キーでタブを切り替える */
@@ -555,7 +562,7 @@ document.getElementById("tabs").addEventListener("keydown", function (e) {
   var k = btns.indexOf(document.activeElement);
   if (k === -1) return;
   var next = btns[(k + (e.key === "ArrowRight" ? 1 : btns.length - 1)) % btns.length];
-  activateTab(next.dataset.tab);
+  selectTab(next.dataset.tab);
   next.focus();
   e.preventDefault();
 });
@@ -756,7 +763,7 @@ function renderDetail(works, i, is3d) {
 
   var html =
     '<article class="detail">' +
-      '<a class="backlink" href="#">← 一覧へ戻る</a>' +
+      '<a class="backlink" href="' + (is3d ? LIST_3D_HASH : "#") + '">← 一覧へ戻る</a>' +
       '<h2>' + w.name + (is3d ? '（立体）' : '') + '</h2>';
 
   /* 展開図は 2D 作品のみ */
@@ -956,6 +963,7 @@ function route() {
   if (i === -1) {
     detailEl.innerHTML = "";
     tabsWrap.style.display = "";
+    activateTab("#" + hash === LIST_3D_HASH ? "3d" : "2d");
     if (!showingList) window.scrollTo(0, listScrollY);
     showingList = true;
     return;
