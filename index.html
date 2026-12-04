@@ -249,6 +249,8 @@ main { padding: 2.5rem 0 4rem; }
 .img-wrap img { max-width: 100%; height: auto; border-radius: 4px; }
 .img-wrap.cp img { max-width: min(320px, 60%); }
 .img-wrap.sheet img { width: 100%; }
+/* 立体の完成形は縦長の絵もあるので、高さを抑える */
+.img-wrap.finished3d img { max-height: 360px; width: auto; }
 .zoom-link { display: inline-block; cursor: zoom-in; }
 .zoom-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .zoom-hint {
@@ -781,7 +783,7 @@ function renderDetail(works, i, is3d) {
   /* 完成形：2D は表裏の 2 枚、3D は立体形状の 1 枚 */
   html += '<div class="content-block"><h3>完成形</h3>';
   if (is3d) {
-    html += '<div class="img-wrap"><img src="' + base + 'finished/' + w.id + '.png" alt="' + w.name + 'の完成形（立体）"></div>';
+    html += '<div class="img-wrap finished3d"><img src="' + base + 'finished/' + w.id + '.png" alt="' + w.name + 'の完成形（立体）"></div>';
   } else {
     html +=
       '<div class="img-wrap dual">' +
