@@ -1,11 +1,11 @@
 {
- "name": "semi",
+ "name": "piano_3d",
  "meta": {
-  "input": "展開図\\semi.opx",
-  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
+  "input": "完成形\\piano_3d.fold",
+  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
   "dirty": true,
-  "model": 10,
-  "model_mode": "fixed",
+  "model": 1,
+  "model_mode": "interactive",
   "rotate": 0,
   "fold_only": false
  },
@@ -20,32 +20,28 @@
   },
   {
    "n": 2,
-   "label": "谷折り",
-   "text": "折り目に合わせて折る。",
-   "image": "02.png",
-   "animation": "02.mp4",
-   "duration": 1900
+   "label": "折り筋をつける",
+   "text": "谷折りして折り筋をつける。",
+   "image": "02.png"
   },
   {
    "n": 3,
-   "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "label": "つぶし折り（三角）",
+   "text": "袋を開いて三角につぶす。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
   },
   {
    "n": 4,
-   "label": "谷折り",
-   "text": "下へ折り下げる。",
-   "image": "04.png",
-   "animation": "04.mp4",
-   "duration": 1900
+   "label": "折り筋をつける",
+   "text": "谷折りして折り筋をつける。",
+   "image": "04.png"
   },
   {
    "n": 5,
-   "label": "谷折り",
-   "text": "下へ折り下げる。",
+   "label": "つぶし折り（三角）",
+   "text": "袋を開いて三角につぶす。",
    "image": "05.png",
    "animation": "05.mp4",
    "duration": 1900
@@ -53,7 +49,7 @@
   {
    "n": 6,
    "label": "谷折り",
-   "text": "手前の1つだけ、下へ折り下げる。",
+   "text": "辺に合わせて折る。",
    "image": "06.png",
    "animation": "06.mp4",
    "duration": 1900
@@ -61,26 +57,26 @@
   {
    "n": 7,
    "label": "谷折り",
-   "text": "下へ折り下げる。",
+   "text": "折り目に合わせて折る。",
    "image": "07.png",
    "animation": "07.mp4",
    "duration": 1900
   },
   {
    "n": 8,
-   "label": "山折り",
-   "text": "後ろへ折る。",
+   "label": "谷折り",
+   "text": "折り目に合わせて折る。",
    "image": "08.png",
    "animation": "08.mp4",
    "duration": 1900
   },
   {
    "n": 9,
-   "label": "山折り",
-   "text": "折り目に合わせて後ろへ折る。",
+   "label": "形を整える",
+   "text": "広げて形を整える。",
    "image": "09.png",
    "animation": "09.mp4",
-   "duration": 1900
+   "duration": 1020
   },
   {
    "n": null,
@@ -90,7 +86,7 @@
   }
  ],
  "source": {
-  "commit": "13307675e1291fb8b533bc6af2410f9f3d0b68f8",
+  "commit": "8d606fdb0ee8bd213dd77f5d7a485defaa69b3a4",
   "modified": true
  }
 }
