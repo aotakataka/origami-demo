@@ -1,0 +1,78 @@
+{
+ "name": "swan",
+ "meta": {
+  "input": "展開図\\swan.opx",
+  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
+  "dirty": true,
+  "model": 6,
+  "model_mode": "fixed",
+  "rotate": 0,
+  "fold_only": false
+ },
+ "steps": [
+  {
+   "n": 1,
+   "label": "折り筋をつける",
+   "text": "半分に折って折り筋をつける。",
+   "image": "01.png"
+  },
+  {
+   "n": 2,
+   "label": "谷折り",
+   "text": "折り目に合わせて折る。",
+   "image": "02.png",
+   "animation": "02.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 3,
+   "label": "谷折り",
+   "text": "折り目に合わせて折る。",
+   "image": "03.png",
+   "animation": "03.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 4,
+   "label": "谷折り",
+   "text": "半分に折る。",
+   "image": "04.png",
+   "animation": "04.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 5,
+   "label": "谷折り",
+   "text": "手前の1つだけ、辺に合わせて折る。裏側も同じように折る。",
+   "image": "05.png",
+   "animation": "05.mp4",
+   "duration": 3800
+  },
+  {
+   "n": 6,
+   "label": "かぶせ折り",
+   "text": "外側にかぶせて折る。",
+   "image": "06.png",
+   "animation": "06.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 7,
+   "label": "中割り折り",
+   "text": "中に割り込ませて折る。",
+   "image": "07.png",
+   "animation": "07.mp4",
+   "duration": 1900
+  },
+  {
+   "n": null,
+   "label": "できあがり",
+   "text": "できあがり",
+   "image": "finish.png"
+  }
+ ],
+ "source": {
+  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
+  "modified": true
+ }
+}
