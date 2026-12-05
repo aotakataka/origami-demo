@@ -2,7 +2,7 @@
  "name": "crab",
  "meta": {
   "input": "展開図\\crab.opx",
-  "commit": "9c6cd6b98369f8bdd6a93ee2d88d06a656521065",
+  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
   "dirty": true,
   "model": 1,
   "model_mode": "interactive",
@@ -132,7 +132,7 @@
   }
  ],
  "source": {
-  "commit": "9c6cd6b98369f8bdd6a93ee2d88d06a656521065",
+  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
   "modified": true
  }
 }

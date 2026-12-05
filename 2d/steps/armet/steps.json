@@ -2,9 +2,9 @@
  "name": "armet",
  "meta": {
   "input": "展開図\\armet.opx",
-  "commit": "9c6cd6b98369f8bdd6a93ee2d88d06a656521065",
+  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
   "dirty": true,
-  "model": 9,
+  "model": 25,
   "model_mode": "fixed",
   "rotate": 180,
   "fold_only": false
@@ -12,40 +12,38 @@
  "steps": [
   {
    "n": 1,
-   "label": "谷折り",
-   "text": "半分に折る。",
-   "image": "01.png",
-   "animation": "01.mp4",
-   "duration": 1900
+   "label": "折り筋をつける",
+   "text": "半分に折って折り筋をつける。",
+   "image": "01.png"
   },
   {
    "n": 2,
-   "label": "山折り",
-   "text": "後ろへ折る。",
+   "label": "谷折り",
+   "text": "折り目に合わせて折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
   },
   {
    "n": 3,
-   "label": "山折り",
-   "text": "後ろへ折る。",
+   "label": "谷折り",
+   "text": "辺に合わせて折る。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
   },
   {
    "n": 4,
-   "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "label": "山折り",
+   "text": "折り目に合わせて後ろへ折る。",
    "image": "04.png",
    "animation": "04.mp4",
    "duration": 1900
   },
   {
    "n": 5,
-   "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "label": "山折り",
+   "text": "折り目に合わせて後ろへ折る。",
    "image": "05.png",
    "animation": "05.mp4",
    "duration": 1900
@@ -53,7 +51,7 @@
   {
    "n": 6,
    "label": "谷折り",
-   "text": "右へ折る。",
+   "text": "折り目に合わせて折る。",
    "image": "06.png",
    "animation": "06.mp4",
    "duration": 1900
@@ -61,7 +59,7 @@
   {
    "n": 7,
    "label": "谷折り",
-   "text": "左へ折る。",
+   "text": "折り目に合わせて折る。",
    "image": "07.png",
    "animation": "07.mp4",
    "duration": 1900
@@ -69,7 +67,7 @@
   {
    "n": 8,
    "label": "谷折り",
-   "text": "手前の1つだけ、上へ折り上げる。",
+   "text": "右へ折る。",
    "image": "08.png",
    "animation": "08.mp4",
    "duration": 1900
@@ -77,17 +75,25 @@
   {
    "n": 9,
    "label": "谷折り",
-   "text": "辺に合わせて折る。",
+   "text": "左へ折る。",
    "image": "09.png",
    "animation": "09.mp4",
    "duration": 1900
   },
   {
    "n": 10,
-   "label": "山折り",
-   "text": "角に合わせて後ろへ折る。",
+   "label": "谷折り",
+   "text": "上へ折り上げる。",
    "image": "10.png",
    "animation": "10.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 11,
+   "label": "谷折り",
+   "text": "辺に合わせて折る。",
+   "image": "11.png",
+   "animation": "11.mp4",
    "duration": 1900
   },
   {
@@ -98,7 +104,7 @@
   }
  ],
  "source": {
-  "commit": "9c6cd6b98369f8bdd6a93ee2d88d06a656521065",
+  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
   "modified": true
  }
 }
