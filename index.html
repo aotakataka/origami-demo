@@ -382,6 +382,8 @@ main { padding: 2.5rem 0 4rem; }
   display: block;
   background: #fff;
 }
+/* 動画に切り替えたら静止画を隠す(上の display: block が hidden 属性を打ち消すため) */
+.step-figure [hidden] { display: none; }
 .step-head {
   display: flex;
   align-items: center;
