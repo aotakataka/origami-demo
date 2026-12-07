@@ -249,6 +249,12 @@ main { padding: 2.5rem 0 4rem; }
 .img-wrap img { max-width: 100%; height: auto; border-radius: 4px; }
 .img-wrap.cp img { max-width: min(320px, 60%); }
 .img-wrap.sheet img { width: 100%; }
+.sheet-page + .sheet-page { margin-top: 1.25rem; }
+.sheet-page-num {
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--text-sub);
+}
 /* 立体の完成形は縦長の絵もあるので、高さを抑える */
 .img-wrap.finished3d img { max-height: 360px; width: auto; }
 .zoom-link { display: inline-block; cursor: zoom-in; }
@@ -664,6 +670,22 @@ function zoomImgHtml(src, alt, attrs) {
     '<img src="' + src + '" alt="' + alt + '"' + attrs + '></a>';
 }
 
+/* 折り図のページを縦に並べる。2ページ以上なら各ページに番号を添える */
+function sheetPagesHtml(dir, files, alt, wrapClass, attrs) {
+  return files.map(function (f, k) {
+    var label = files.length > 1 ? '（' + (k + 1) + '/' + files.length + 'ページ）' : '';
+    return '<div class="img-wrap sheet-page' + wrapClass + '">' +
+      zoomImgHtml(dir + esc(f), alt + label, attrs) +
+      (label ? '<p class="sheet-page-num">' + (k + 1) + ' / ' + files.length + '</p>' : '') +
+    '</div>';
+  }).join("");
+}
+
+/* steps.json に書いた折り図のページ。古いデータには無いので1ページ目だけにする */
+function sheetFiles(data, name) {
+  return (data && data.sheets && data.sheets[name] && data.sheets[name].length) ? data.sheets[name] : [name + '.png'];
+}
+
 /* アニメーションのブロック。key は同一ページ内で一意な識別子 */
 function animBlockHtml(key, title) {
   return '<div class="content-block"><h3>' + title + '</h3>' +
@@ -798,7 +820,7 @@ function renderDetail(works, i, is3d) {
 
   html +=
     '<div class="content-block"><h3>折り順</h3>' +
-      '<div class="img-wrap">' + zoomImgHtml(base + 'steps/' + w.id + '/fold.png', w.name + 'の折り順', '') + '</div>' +
+      '<div id="foldSheets">' + sheetPagesHtml(base + 'steps/' + w.id + '/', ['fold.png'], w.name + 'の折り順', '', '') + '</div>' +
       '<p class="zoom-hint">画像をタップすると拡大して見られます</p>' +
       '<div class="legend cp-legend">' +
         '<span class="legend-item"><span class="legend-swatch front"></span> 表面</span>' +
@@ -829,6 +851,17 @@ function renderDetail(works, i, is3d) {
   }
 
   tabsWrap.style.display = "none";
+
+  var sheets = document.getElementById("foldSheets");
+  fetch(base + 'steps/' + w.id + '/steps.json')
+    .then(function (res) { return res.ok ? res.json() : null; })
+    .then(function (data) {
+      var files = sheetFiles(data, "fold");
+      /* 表示中に別の作品へ移っていたら描かない */
+      if (files.length < 2 || document.getElementById("foldSheets") !== sheets) return;
+      sheets.innerHTML = sheetPagesHtml(base + 'steps/' + w.id + '/', files, w.name + 'の折り順', '', '');
+    })
+    .catch(function () {});
 }
 
 /* HTML に埋め込む文字列をエスケープする */
@@ -891,7 +924,7 @@ function renderSteps(works, i, is3d) {
           '</li>';
         }).join("") + '</ol>' +
         '<div class="content-block"><h3>折り順（全体）</h3>' +
-          '<div class="img-wrap sheet">' + zoomImgHtml(dir + 'fold_text.png', esc(w.name) + 'の折り順（全工程）', ' loading="lazy"') + '</div>' +
+          sheetPagesHtml(dir, sheetFiles(data, "fold_text"), esc(w.name) + 'の折り順（全工程）', ' sheet', ' loading="lazy"') +
           '<p class="zoom-hint">画像をタップすると拡大して見られます</p>' +
           '<div class="legend cp-legend">' +
             '<span class="legend-item"><span class="legend-swatch front"></span> 表面</span>' +

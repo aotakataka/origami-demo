@@ -48,7 +48,7 @@ index.html               ページ本体(作品の一覧もここに書いてい
   crease_patterns/       展開図
   finished/              完成形(2D は表と裏)
   animations/            作品全体の折りたたみアニメーション
-  steps/{作品}/           工程ごとの絵・アニメーション、折り順の一覧画像、工程の並び(steps.json)
+  steps/{作品}/           工程ごとの絵・アニメーション、折り順の一覧画像(9工程ごとに fold.png・fold_2.png …)、工程の並びとページの一覧(steps.json)
 og.png, favicon.*        共有したときの画像とアイコン
 ```
 
