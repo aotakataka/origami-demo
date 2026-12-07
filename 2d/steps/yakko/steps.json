@@ -2,8 +2,8 @@
  "name": "yakko",
  "meta": {
   "input": "展開図\\yakko.opx",
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "dirty": true,
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "dirty": false,
   "model": 1,
   "model_mode": "interactive",
   "rotate": 180,
@@ -13,13 +13,13 @@
   {
    "n": 1,
    "label": "折り筋をつける",
-   "text": "半分に折って折り筋をつける。",
+   "text": "半分に折り、折り筋をつけて戻す。",
    "image": "01.png"
   },
   {
    "n": 2,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "中心線に合わせて左下へ折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
@@ -27,7 +27,7 @@
   {
    "n": 3,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "下側も同じように折る。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
@@ -35,7 +35,7 @@
   {
    "n": 4,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "中心線に合わせて右下へ折る。",
    "image": "04.png",
    "animation": "04.mp4",
    "duration": 1900
@@ -43,7 +43,7 @@
   {
    "n": 5,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "下側も同じように折る。",
    "image": "05.png",
    "animation": "05.mp4",
    "duration": 1900
@@ -51,7 +51,7 @@
   {
    "n": 6,
    "label": "山折り",
-   "text": "折り目に合わせて後ろへ折る。",
+   "text": "中心線に合わせて後ろへ折る。",
    "image": "06.png",
    "animation": "06.mp4",
    "duration": 1900
@@ -59,7 +59,7 @@
   {
    "n": 7,
    "label": "山折り",
-   "text": "折り目に合わせて後ろへ折る。",
+   "text": "左上側も同じように後ろへ折る。",
    "image": "07.png",
    "animation": "07.mp4",
    "duration": 1900
@@ -67,7 +67,7 @@
   {
    "n": 8,
    "label": "山折り",
-   "text": "折り目に合わせて後ろへ折る。",
+   "text": "中心線に合わせて後ろへ折る。",
    "image": "08.png",
    "animation": "08.mp4",
    "duration": 1900
@@ -75,7 +75,7 @@
   {
    "n": 9,
    "label": "山折り",
-   "text": "折り目に合わせて後ろへ折る。",
+   "text": "右下側も同じように後ろへ折る。",
    "image": "09.png",
    "animation": "09.mp4",
    "duration": 1900
@@ -83,7 +83,7 @@
   {
    "n": 10,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "中心線に合わせて左上へ折る。",
    "image": "10.png",
    "animation": "10.mp4",
    "duration": 1900
@@ -91,7 +91,7 @@
   {
    "n": 11,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "左上側も同じように折る。",
    "image": "11.png",
    "animation": "11.mp4",
    "duration": 1900
@@ -99,7 +99,7 @@
   {
    "n": 12,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "折り目に合わせて左下へ折る。",
    "image": "12.png",
    "animation": "12.mp4",
    "duration": 1900
@@ -107,7 +107,7 @@
   {
    "n": 13,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "左下側も同じように折る。",
    "image": "13.png",
    "animation": "13.mp4",
    "duration": 1900
@@ -123,7 +123,7 @@
   {
    "n": 15,
    "label": "つぶし折り（両開き）",
-   "text": "袋を開いて上下につぶす。",
+   "text": "袋を上下に開いて、平らにつぶす。",
    "image": "15.png",
    "animation": "15.mp4",
    "duration": 1900
@@ -131,7 +131,7 @@
   {
    "n": 16,
    "label": "つぶし折り（両開き）",
-   "text": "袋を開いて左右につぶす。",
+   "text": "袋を左右に開いて、平らにつぶす。",
    "image": "16.png",
    "animation": "16.mp4",
    "duration": 1900
@@ -139,7 +139,7 @@
   {
    "n": 17,
    "label": "つぶし折り（両開き）",
-   "text": "袋を開いて上下につぶす。",
+   "text": "袋を上下に開いて、平らにつぶす。",
    "image": "17.png",
    "animation": "17.mp4",
    "duration": 1900
@@ -151,8 +151,18 @@
    "image": "finish.png"
   }
  ],
+ "sheets": {
+  "fold": [
+   "fold.png",
+   "fold_2.png"
+  ],
+  "fold_text": [
+   "fold_text.png",
+   "fold_text_2.png"
+  ]
+ },
  "source": {
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "modified": true
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "modified": false
  }
 }

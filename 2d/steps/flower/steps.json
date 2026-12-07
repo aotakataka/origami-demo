@@ -2,8 +2,8 @@
  "name": "flower",
  "meta": {
   "input": "展開図\\flower.opx",
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "dirty": true,
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "dirty": false,
   "model": 1,
   "model_mode": "interactive",
   "rotate": 0,
@@ -41,8 +41,16 @@
    "image": "finish.png"
   }
  ],
+ "sheets": {
+  "fold": [
+   "fold.png"
+  ],
+  "fold_text": [
+   "fold_text.png"
+  ]
+ },
  "source": {
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "modified": true
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "modified": false
  }
 }

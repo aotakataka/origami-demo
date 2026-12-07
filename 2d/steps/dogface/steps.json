@@ -2,7 +2,7 @@
  "name": "dogface",
  "meta": {
   "input": "展開図\\dogface.opx",
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
+  "commit": "16b2004cfb47bb58d2c2c55a512d181aab7a69b3",
   "dirty": true,
   "model": 2,
   "model_mode": "fixed",
@@ -29,7 +29,7 @@
   {
    "n": 3,
    "label": "谷折り",
-   "text": "左下へ折る。",
+   "text": "右側も同じように折る。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
@@ -49,8 +49,16 @@
    "image": "finish.png"
   }
  ],
+ "sheets": {
+  "fold": [
+   "fold.png"
+  ],
+  "fold_text": [
+   "fold_text.png"
+  ]
+ },
  "source": {
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
+  "commit": "16b2004cfb47bb58d2c2c55a512d181aab7a69b3",
   "modified": true
  }
 }

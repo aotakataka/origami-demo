@@ -2,7 +2,7 @@
  "name": "crab",
  "meta": {
   "input": "展開図\\crab.opx",
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
+  "commit": "16b2004cfb47bb58d2c2c55a512d181aab7a69b3",
   "dirty": true,
   "model": 1,
   "model_mode": "interactive",
@@ -13,13 +13,13 @@
   {
    "n": 1,
    "label": "折り筋をつける",
-   "text": "半分に折って折り筋をつける。",
+   "text": "半分に折り、折り筋をつけて戻す。",
    "image": "01.png"
   },
   {
    "n": 2,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "中心線に合わせて右へ折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
@@ -27,7 +27,7 @@
   {
    "n": 3,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "右側も同じように折る。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
@@ -35,13 +35,13 @@
   {
    "n": 4,
    "label": "折り筋をつける",
-   "text": "谷折りして折り筋をつける。",
+   "text": "つぶす部分を一度折り、折り筋をつけて戻す。",
    "image": "04.png"
   },
   {
    "n": 5,
    "label": "つぶし折り（両開き）",
-   "text": "袋を開いて左右につぶす。",
+   "text": "袋を左右に開いて、平らにつぶす。",
    "image": "05.png",
    "animation": "05.mp4",
    "duration": 1900
@@ -49,13 +49,13 @@
   {
    "n": 6,
    "label": "折り筋をつける",
-   "text": "谷折りして折り筋をつける。",
+   "text": "つぶす部分を一度折り、折り筋をつけて戻す。",
    "image": "06.png"
   },
   {
    "n": 7,
    "label": "つぶし折り（両開き）",
-   "text": "袋を開いて左右につぶす。",
+   "text": "袋を左右に開いて、平らにつぶす。",
    "image": "07.png",
    "animation": "07.mp4",
    "duration": 1900
@@ -71,7 +71,7 @@
   {
    "n": 9,
    "label": "谷折り",
-   "text": "左下へ折る。",
+   "text": "右側も同じように折る。",
    "image": "09.png",
    "animation": "09.mp4",
    "duration": 1900
@@ -87,7 +87,7 @@
   {
    "n": 11,
    "label": "谷折り",
-   "text": "上へ折り上げる。",
+   "text": "右側も同じように折る。",
    "image": "11.png",
    "animation": "11.mp4",
    "duration": 1900
@@ -103,7 +103,7 @@
   {
    "n": 13,
    "label": "谷折り",
-   "text": "下へ折り下げる。",
+   "text": "右側も同じように折る。",
    "image": "13.png",
    "animation": "13.mp4",
    "duration": 1900
@@ -131,8 +131,18 @@
    "image": "finish.png"
   }
  ],
+ "sheets": {
+  "fold": [
+   "fold.png",
+   "fold_2.png"
+  ],
+  "fold_text": [
+   "fold_text.png",
+   "fold_text_2.png"
+  ]
+ },
  "source": {
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
+  "commit": "16b2004cfb47bb58d2c2c55a512d181aab7a69b3",
   "modified": true
  }
 }

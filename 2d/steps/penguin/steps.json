@@ -2,8 +2,8 @@
  "name": "penguin",
  "meta": {
   "input": "展開図\\penguin.opx",
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "dirty": true,
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "dirty": false,
   "model": 2,
   "model_mode": "fixed",
   "rotate": 0,
@@ -21,7 +21,7 @@
   {
    "n": 2,
    "label": "谷折り",
-   "text": "右へ折る。",
+   "text": "左下側も同じように折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
@@ -29,7 +29,7 @@
   {
    "n": 3,
    "label": "山折り",
-   "text": "後ろへ折る。",
+   "text": "右上側を後ろへ折る。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
@@ -37,7 +37,7 @@
   {
    "n": 4,
    "label": "山折り",
-   "text": "後ろへ折る。",
+   "text": "左下側も同じように後ろへ折る。",
    "image": "04.png",
    "animation": "04.mp4",
    "duration": 1900
@@ -45,7 +45,7 @@
   {
    "n": 5,
    "label": "山折り",
-   "text": "後ろへ折る。",
+   "text": "右下側を後ろへ折る。",
    "image": "05.png",
    "animation": "05.mp4",
    "duration": 1900
@@ -53,7 +53,7 @@
   {
    "n": 6,
    "label": "山折り",
-   "text": "半分を後ろへ折る。",
+   "text": "後ろへ半分に折る。",
    "image": "06.png",
    "animation": "06.mp4",
    "duration": 1900
@@ -61,7 +61,7 @@
   {
    "n": 7,
    "label": "かぶせ折り",
-   "text": "外側にかぶせて折る。",
+   "text": "外側へかぶせるように折る。",
    "image": "07.png",
    "animation": "07.mp4",
    "duration": 1900
@@ -73,8 +73,16 @@
    "image": "finish.png"
   }
  ],
+ "sheets": {
+  "fold": [
+   "fold.png"
+  ],
+  "fold_text": [
+   "fold_text.png"
+  ]
+ },
  "source": {
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "modified": true
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "modified": false
  }
 }

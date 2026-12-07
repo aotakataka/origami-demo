@@ -2,8 +2,8 @@
  "name": "pig",
  "meta": {
   "input": "展開図\\pig.opx",
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "dirty": true,
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "dirty": false,
   "model": 1,
   "model_mode": "fixed",
   "rotate": 0,
@@ -13,13 +13,13 @@
   {
    "n": 1,
    "label": "折り筋をつける",
-   "text": "半分に折って折り筋をつける。",
+   "text": "半分に折り、折り筋をつけて戻す。",
    "image": "01.png"
   },
   {
    "n": 2,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "中心線に合わせて下へ折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
@@ -27,7 +27,7 @@
   {
    "n": 3,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。",
+   "text": "下側も同じように折る。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
@@ -35,7 +35,7 @@
   {
    "n": 4,
    "label": "山折り",
-   "text": "半分を後ろへ折る。",
+   "text": "後ろへ半分に折る。",
    "image": "04.png",
    "animation": "04.mp4",
    "duration": 1900
@@ -43,13 +43,13 @@
   {
    "n": 5,
    "label": "折り筋をつける",
-   "text": "谷折りして折り筋をつける。",
+   "text": "つぶす部分を一度折り、折り筋をつけて戻す。",
    "image": "05.png"
   },
   {
    "n": 6,
    "label": "つぶし折り（三角）",
-   "text": "袋を開いて三角につぶす。裏側も同じように折る。",
+   "text": "袋を開いて、三角に平らにつぶす。裏側も同じように折る。",
    "image": "06.png",
    "animation": "06.mp4",
    "duration": 3800
@@ -57,13 +57,13 @@
   {
    "n": 7,
    "label": "折り筋をつける",
-   "text": "谷折りして折り筋をつける。",
+   "text": "つぶす部分を一度折り、折り筋をつけて戻す。",
    "image": "07.png"
   },
   {
    "n": 8,
    "label": "つぶし折り（三角）",
-   "text": "袋を開いて三角につぶす。裏側も同じように折る。",
+   "text": "袋を開いて、三角に平らにつぶす。裏側も同じように折る。",
    "image": "08.png",
    "animation": "08.mp4",
    "duration": 3800
@@ -71,7 +71,7 @@
   {
    "n": 9,
    "label": "中割り折り",
-   "text": "中に割り込ませて折る。",
+   "text": "間を開いて、内側へ折り込む。",
    "image": "09.png",
    "animation": "09.mp4",
    "duration": 1900
@@ -79,7 +79,7 @@
   {
    "n": 10,
    "label": "中割り折り",
-   "text": "中に割り込ませて折る。",
+   "text": "間を開いて、内側へ折り込む。",
    "image": "10.png",
    "animation": "10.mp4",
    "duration": 1900
@@ -87,7 +87,7 @@
   {
    "n": 11,
    "label": "中割り折り",
-   "text": "中に割り込ませて折る。",
+   "text": "間を開いて、内側へ折り込む。",
    "image": "11.png",
    "animation": "11.mp4",
    "duration": 1900
@@ -95,7 +95,7 @@
   {
    "n": 12,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。裏側も同じように折る。",
+   "text": "折り目に合わせて左下へ折る。裏側も同じように折る。",
    "image": "12.png",
    "animation": "12.mp4",
    "duration": 3800
@@ -103,7 +103,7 @@
   {
    "n": 13,
    "label": "谷折り",
-   "text": "折り目に合わせて折る。裏側も同じように折る。",
+   "text": "右側も同じように折る。裏側も同じように折る。",
    "image": "13.png",
    "animation": "13.mp4",
    "duration": 3800
@@ -115,8 +115,18 @@
    "image": "finish.png"
   }
  ],
+ "sheets": {
+  "fold": [
+   "fold.png",
+   "fold_2.png"
+  ],
+  "fold_text": [
+   "fold_text.png",
+   "fold_text_2.png"
+  ]
+ },
  "source": {
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "modified": true
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "modified": false
  }
 }

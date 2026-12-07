@@ -2,8 +2,8 @@
  "name": "crane_3d",
  "meta": {
   "input": "完成形\\crane_3d.fold",
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "dirty": true,
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "dirty": false,
   "model": 1,
   "model_mode": "interactive",
   "rotate": 180,
@@ -21,13 +21,13 @@
   {
    "n": 2,
    "label": "折り筋をつける",
-   "text": "谷折りして折り筋をつける。",
+   "text": "つぶす部分を一度折り、折り筋をつけて戻す。",
    "image": "02.png"
   },
   {
    "n": 3,
    "label": "つぶし折り（四角）",
-   "text": "袋を開いて四角につぶす。",
+   "text": "袋を開いて、四角く平らにつぶす。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
@@ -43,7 +43,7 @@
   {
    "n": 5,
    "label": "つぶし折り（四角）",
-   "text": "袋を開いて四角につぶす。",
+   "text": "袋を開いて、四角く平らにつぶす。",
    "image": "05.png",
    "animation": "05.mp4",
    "duration": 1900
@@ -51,13 +51,13 @@
   {
    "n": 6,
    "label": "折り筋をつける",
-   "text": "谷折りして折り筋をつける。",
+   "text": "左右の辺と上の角を一度折り、折り筋をつけて戻す。",
    "image": "06.png"
   },
   {
    "n": 7,
    "label": "花弁折り",
-   "text": "折り筋で上の1枚を開きながら左右を折り込む。裏側も同じように折る。",
+   "text": "折り筋を使って、上の1枚を持ち上げながら、左右を内側へ折り込む。裏側も同じように折る。",
    "image": "07.png",
    "animation": "07.mp4",
    "duration": 3800
@@ -65,7 +65,7 @@
   {
    "n": 8,
    "label": "谷折り",
-   "text": "手前の1つだけ、折り目に合わせて折る。裏側も同じように折る。",
+   "text": "手前の1つだけ、中心線に合わせて左へ折る。裏側も同じように折る。",
    "image": "08.png",
    "animation": "08.mp4",
    "duration": 3800
@@ -73,7 +73,7 @@
   {
    "n": 9,
    "label": "谷折り",
-   "text": "手前の1つだけ、折り目に合わせて折る。裏側も同じように折る。",
+   "text": "左側も同じように折る。裏側も同じように折る。",
    "image": "09.png",
    "animation": "09.mp4",
    "duration": 3800
@@ -81,7 +81,7 @@
   {
    "n": 10,
    "label": "中割り折り",
-   "text": "中に割り込ませて折る。",
+   "text": "間を開いて、内側へ折り込む。",
    "image": "10.png",
    "animation": "10.mp4",
    "duration": 1900
@@ -89,7 +89,7 @@
   {
    "n": 11,
    "label": "中割り折り",
-   "text": "中に割り込ませて折る。",
+   "text": "間を開いて、内側へ折り込む。",
    "image": "11.png",
    "animation": "11.mp4",
    "duration": 1900
@@ -97,7 +97,7 @@
   {
    "n": 12,
    "label": "中割り折り",
-   "text": "中に割り込ませて折る。",
+   "text": "間を開いて、内側へ折り込む。",
    "image": "12.png",
    "animation": "12.mp4",
    "duration": 1900
@@ -125,8 +125,18 @@
    "image": "finish.png"
   }
  ],
+ "sheets": {
+  "fold": [
+   "fold.png",
+   "fold_2.png"
+  ],
+  "fold_text": [
+   "fold_text.png",
+   "fold_text_2.png"
+  ]
+ },
  "source": {
-  "commit": "df4701d13db1e4e71c26b27fd0f50e90cb7d6de5",
-  "modified": true
+  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
+  "modified": false
  }
 }
