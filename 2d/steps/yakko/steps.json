@@ -2,8 +2,8 @@
  "name": "yakko",
  "meta": {
   "input": "展開図\\yakko.opx",
-  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
-  "dirty": false,
+  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
+  "dirty": true,
   "model": 1,
   "model_mode": "interactive",
   "rotate": 180,
@@ -162,7 +162,7 @@
   ]
  },
  "source": {
-  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
-  "modified": false
+  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
+  "modified": true
  }
 }

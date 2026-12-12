@@ -2,7 +2,7 @@
  "name": "dogface",
  "meta": {
   "input": "展開図\\dogface.opx",
-  "commit": "16b2004cfb47bb58d2c2c55a512d181aab7a69b3",
+  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
   "dirty": true,
   "model": 2,
   "model_mode": "fixed",
@@ -58,7 +58,7 @@
   ]
  },
  "source": {
-  "commit": "16b2004cfb47bb58d2c2c55a512d181aab7a69b3",
+  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
   "modified": true
  }
 }

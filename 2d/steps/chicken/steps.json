@@ -2,9 +2,9 @@
  "name": "chicken",
  "meta": {
   "input": "展開図\\chicken.opx",
-  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
-  "dirty": false,
-  "model": 2,
+  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
+  "dirty": true,
+  "model": 5,
   "model_mode": "fixed",
   "rotate": 0,
   "fold_only": false
@@ -12,30 +12,32 @@
  "steps": [
   {
    "n": 1,
-   "label": "折り筋をつける",
-   "text": "半分に折り、折り筋をつけて戻す。",
-   "image": "01.png"
+   "label": "谷折り",
+   "text": "半分に折る。",
+   "image": "01.png",
+   "animation": "01.mp4",
+   "duration": 1900
   },
   {
    "n": 2,
    "label": "谷折り",
-   "text": "中心線に合わせて左上へ折る。",
+   "text": "半分に折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
   },
   {
    "n": 3,
-   "label": "谷折り",
-   "text": "左上側も同じように折る。",
+   "label": "つぶし折り",
+   "text": "袋を開いて、平らにつぶす。裏側も同じように折る。",
    "image": "03.png",
    "animation": "03.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 4,
-   "label": "谷折り",
-   "text": "半分に折る。",
+   "label": "かぶせ折り",
+   "text": "外側へかぶせるように折る。",
    "image": "04.png",
    "animation": "04.mp4",
    "duration": 1900
@@ -50,27 +52,11 @@
   },
   {
    "n": 6,
-   "label": "谷折り",
-   "text": "右上へ折る。",
+   "label": "中割り折り",
+   "text": "間を開いて、内側へ折り込む。",
    "image": "06.png",
    "animation": "06.mp4",
    "duration": 1900
-  },
-  {
-   "n": 7,
-   "label": "かぶせ折り",
-   "text": "外側へかぶせるように折る。",
-   "image": "07.png",
-   "animation": "07.mp4",
-   "duration": 1900
-  },
-  {
-   "n": 8,
-   "label": "裏返す",
-   "text": "裏返す。",
-   "image": "08.png",
-   "animation": "08.mp4",
-   "duration": 1400
   },
   {
    "n": null,
@@ -88,7 +74,7 @@
   ]
  },
  "source": {
-  "commit": "59204146653f2c25040ad82cc95266e575cd7aa7",
-  "modified": false
+  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
+  "modified": true
  }
 }
