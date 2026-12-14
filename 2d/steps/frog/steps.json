@@ -1,0 +1,176 @@
+{
+ "name": "frog",
+ "meta": {
+  "input": "展開図\\frog.opx",
+  "commit": "64753be2b91582cecb8e7c027c08a9c815e3d03c",
+  "dirty": true,
+  "model": 2,
+  "model_mode": "fixed",
+  "rotate": 0,
+  "fold_only": false
+ },
+ "steps": [
+  {
+   "n": 1,
+   "label": "谷折り",
+   "text": "半分に折る。",
+   "image": "01.png",
+   "animation": "01.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 2,
+   "label": "谷折り",
+   "text": "上へ折り上げる。",
+   "image": "02.png",
+   "animation": "02.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 3,
+   "label": "折り筋をつける",
+   "text": "対角線と中心線で折って、折り筋をつける。",
+   "image": "03.png"
+  },
+  {
+   "n": 4,
+   "label": "水風船基本形折り",
+   "text": "折り筋を使って、左右を内側へ入れながら三角にたたむ。",
+   "image": "04.png",
+   "animation": "04.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 5,
+   "label": "谷折り",
+   "text": "中心線に合わせて左上へ折る。",
+   "image": "05.png",
+   "animation": "05.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 6,
+   "label": "谷折り",
+   "text": "左側も同じように折る。",
+   "image": "06.png",
+   "animation": "06.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 7,
+   "label": "谷折り",
+   "text": "中心線に合わせて右へ折る。",
+   "image": "07.png",
+   "animation": "07.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 8,
+   "label": "谷折り",
+   "text": "右側も同じように折る。",
+   "image": "08.png",
+   "animation": "08.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 9,
+   "label": "折り筋をつける",
+   "text": "つぶす部分を一度折り、折り筋をつけて戻す。",
+   "image": "09.png"
+  },
+  {
+   "n": 10,
+   "label": "つぶし折り（両開き）",
+   "text": "袋を左右に開いて、平らにつぶす。",
+   "image": "10.png",
+   "animation": "10.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 11,
+   "label": "谷折り",
+   "text": "中心線に合わせて右下へ折る。",
+   "image": "11.png",
+   "animation": "11.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 12,
+   "label": "谷折り",
+   "text": "右側も同じように折る。",
+   "image": "12.png",
+   "animation": "12.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 13,
+   "label": "谷折り",
+   "text": "折り目に合わせて左下へ折る。",
+   "image": "13.png",
+   "animation": "13.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 14,
+   "label": "谷折り",
+   "text": "右側も同じように折る。",
+   "image": "14.png",
+   "animation": "14.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 15,
+   "label": "谷折り",
+   "text": "折り目に合わせて右上へ折る。",
+   "image": "15.png",
+   "animation": "15.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 16,
+   "label": "谷折り",
+   "text": "左側も同じように折る。",
+   "image": "16.png",
+   "animation": "16.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 17,
+   "label": "谷折り",
+   "text": "辺に合わせて下へ折る。",
+   "image": "17.png",
+   "animation": "17.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 18,
+   "label": "山折り",
+   "text": "辺に合わせて後ろへ折る。",
+   "image": "18.png",
+   "animation": "18.mp4",
+   "duration": 1900
+  },
+  {
+   "n": null,
+   "label": "できあがり",
+   "text": "できあがり",
+   "image": "finish.png"
+  }
+ ],
+ "sheets": {
+  "fold": [
+   "fold.png",
+   "fold_2.png",
+   "fold_3.png"
+  ],
+  "fold_text": [
+   "fold_text.png",
+   "fold_text_2.png",
+   "fold_text_3.png"
+  ]
+ },
+ "source": {
+  "commit": "64753be2b91582cecb8e7c027c08a9c815e3d03c",
+  "modified": true
+ }
+}
