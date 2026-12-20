@@ -1,0 +1,182 @@
+{
+ "name": "giraffe",
+ "meta": {
+  "input": "展開図\\giraffe.opx",
+  "commit": "9337d15a05ea1b34395be59a85074f7f17263800",
+  "dirty": false,
+  "model": 8,
+  "model_mode": "fixed",
+  "rotate": 0,
+  "fold_only": false
+ },
+ "steps": [
+  {
+   "n": 1,
+   "label": "折り筋をつける",
+   "text": "半分に折り、折り筋をつけて戻す。",
+   "image": "01.png"
+  },
+  {
+   "n": 2,
+   "label": "谷折り",
+   "text": "中心線に合わせて右下へ折る。",
+   "image": "02.png",
+   "animation": "02.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 3,
+   "label": "谷折り",
+   "text": "右下側も同じように折る。",
+   "image": "03.png",
+   "animation": "03.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 4,
+   "label": "谷折り",
+   "text": "右上へ折る。",
+   "image": "04.png",
+   "animation": "04.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 5,
+   "label": "谷折り",
+   "text": "中心線に合わせて右へ折る。",
+   "image": "05.png",
+   "animation": "05.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 6,
+   "label": "中割り折り",
+   "text": "間を開いて、内側へ折り込む。",
+   "image": "06.png",
+   "animation": "06.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 7,
+   "label": "引き出し折り",
+   "text": "折り込んだ角を、間から引き出して平らに折る。",
+   "image": "07.png",
+   "animation": "07.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 8,
+   "label": "引き出し折り",
+   "text": "折り込んだ角を、間から引き出して平らに折る。",
+   "image": "08.png",
+   "animation": "08.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 9,
+   "label": "引き出し折り",
+   "text": "折り込んだ角を、間から引き出して平らに折る。",
+   "image": "09.png",
+   "animation": "09.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 10,
+   "label": "山折り",
+   "text": "辺に合わせて後ろへ折る。",
+   "image": "10.png",
+   "animation": "10.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 11,
+   "label": "折り筋をつける",
+   "text": "角を一度折り、折り筋をつけて戻す。",
+   "image": "11.png"
+  },
+  {
+   "n": 12,
+   "label": "閉じた沈め折り",
+   "text": "折り筋を使って、開かずに、そのまま内側へ押し込んで沈める。",
+   "image": "12.png",
+   "animation": "12.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 13,
+   "label": "中割り折り",
+   "text": "間を開いて、内側へ折り込む。",
+   "image": "13.png",
+   "animation": "13.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 14,
+   "label": "中割り折り",
+   "text": "間を開いて、内側へ折り込む。",
+   "image": "14.png",
+   "animation": "14.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 15,
+   "label": "中割り折り",
+   "text": "間を開いて、内側へ折り込む。",
+   "image": "15.png",
+   "animation": "15.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 16,
+   "label": "中割り折り",
+   "text": "間を開いて、内側へ折り込む。",
+   "image": "16.png",
+   "animation": "16.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 17,
+   "label": "谷折り",
+   "text": "辺に合わせて左下へ折る。裏側も同じように折る。",
+   "image": "17.png",
+   "animation": "17.mp4",
+   "duration": 3800
+  },
+  {
+   "n": 18,
+   "label": "折り筋をつける",
+   "text": "角を一度折り、折り筋をつけて戻す。",
+   "image": "18.png"
+  },
+  {
+   "n": 19,
+   "label": "差し込み折り",
+   "text": "折り筋を使って、折り返して、別の層のすき間へ差し込む。裏側も同じように折る。",
+   "image": "19.png",
+   "animation": "19.mp4",
+   "duration": 3800
+  },
+  {
+   "n": null,
+   "label": "できあがり",
+   "text": "できあがり",
+   "image": "finish.png"
+  }
+ ],
+ "sheets": {
+  "fold": [
+   "fold.png",
+   "fold_2.png",
+   "fold_3.png"
+  ],
+  "fold_text": [
+   "fold_text.png",
+   "fold_text_2.png",
+   "fold_text_3.png"
+  ]
+ },
+ "source": {
+  "commit": "9337d15a05ea1b34395be59a85074f7f17263800",
+  "modified": false
+ }
+}
