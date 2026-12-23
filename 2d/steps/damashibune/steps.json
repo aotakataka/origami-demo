@@ -2,8 +2,8 @@
  "name": "damashibune",
  "meta": {
   "input": "展開図\\damashibune.opx",
-  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
-  "dirty": true,
+  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
+  "dirty": false,
   "model": 1,
   "model_mode": "interactive",
   "rotate": 0,
@@ -19,7 +19,7 @@
   {
    "n": 2,
    "label": "谷折り",
-   "text": "中心線に合わせて右へ折る。",
+   "text": "中心線に合わせて左へ折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
@@ -27,7 +27,7 @@
   {
    "n": 3,
    "label": "谷折り",
-   "text": "右側も同じように折る。",
+   "text": "左側も同じように折る。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
@@ -102,7 +102,7 @@
   ]
  },
  "source": {
-  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
-  "modified": true
+  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
+  "modified": false
  }
 }

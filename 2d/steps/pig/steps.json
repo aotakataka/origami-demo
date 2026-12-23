@@ -2,8 +2,8 @@
  "name": "pig",
  "meta": {
   "input": "展開図\\pig.opx",
-  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
-  "dirty": true,
+  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
+  "dirty": false,
   "model": 1,
   "model_mode": "fixed",
   "rotate": 0,
@@ -126,7 +126,7 @@
   ]
  },
  "source": {
-  "commit": "978f9db2f1e326a0b41132289726f10db63a84ec",
-  "modified": true
+  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
+  "modified": false
  }
 }

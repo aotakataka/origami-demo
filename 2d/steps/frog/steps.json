@@ -2,7 +2,7 @@
  "name": "frog",
  "meta": {
   "input": "展開図\\frog.opx",
-  "commit": "64753be2b91582cecb8e7c027c08a9c815e3d03c",
+  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
   "dirty": true,
   "model": 2,
   "model_mode": "fixed",
@@ -105,7 +105,7 @@
   {
    "n": 13,
    "label": "谷折り",
-   "text": "折り目に合わせて左下へ折る。",
+   "text": "折り目に合わせて左上へ折る。",
    "image": "13.png",
    "animation": "13.mp4",
    "duration": 1900
@@ -113,7 +113,7 @@
   {
    "n": 14,
    "label": "谷折り",
-   "text": "右側も同じように折る。",
+   "text": "上側も同じように折る。",
    "image": "14.png",
    "animation": "14.mp4",
    "duration": 1900
@@ -121,7 +121,7 @@
   {
    "n": 15,
    "label": "谷折り",
-   "text": "折り目に合わせて右上へ折る。",
+   "text": "折り目に合わせて右下へ折る。",
    "image": "15.png",
    "animation": "15.mp4",
    "duration": 1900
@@ -129,7 +129,7 @@
   {
    "n": 16,
    "label": "谷折り",
-   "text": "左側も同じように折る。",
+   "text": "折り目に合わせて右上へ折る。",
    "image": "16.png",
    "animation": "16.mp4",
    "duration": 1900
@@ -170,7 +170,7 @@
   ]
  },
  "source": {
-  "commit": "64753be2b91582cecb8e7c027c08a9c815e3d03c",
+  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
   "modified": true
  }
 }
