@@ -2,7 +2,7 @@
  "name": "hikouki_3d",
  "meta": {
   "input": "完成形\\hikouki_3d.fold",
-  "commit": "94cf6aa44ce6a57cab650efb3d8bc8339932a87f",
+  "commit": "b97e4d3a678ead69949ee2a682f999e647c1cc24",
   "dirty": false,
   "model": 1,
   "model_mode": "interactive",
@@ -98,7 +98,7 @@
   ]
  },
  "source": {
-  "commit": "94cf6aa44ce6a57cab650efb3d8bc8339932a87f",
+  "commit": "b97e4d3a678ead69949ee2a682f999e647c1cc24",
   "modified": false
  }
 }
