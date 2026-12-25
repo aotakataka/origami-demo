@@ -2,7 +2,7 @@
  "name": "yakko",
  "meta": {
   "input": "展開図\\yakko.opx",
-  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
+  "commit": "94cf6aa44ce6a57cab650efb3d8bc8339932a87f",
   "dirty": false,
   "model": 1,
   "model_mode": "interactive",
@@ -91,7 +91,7 @@
   {
    "n": 11,
    "label": "谷折り",
-   "text": "左上側も同じように折る。",
+   "text": "上側も同じように折る。",
    "image": "11.png",
    "animation": "11.mp4",
    "duration": 1900
@@ -99,7 +99,7 @@
   {
    "n": 12,
    "label": "谷折り",
-   "text": "折り目に合わせて左下へ折る。",
+   "text": "中心線に合わせて右下へ折る。",
    "image": "12.png",
    "animation": "12.mp4",
    "duration": 1900
@@ -107,7 +107,7 @@
   {
    "n": 13,
    "label": "谷折り",
-   "text": "左下側も同じように折る。",
+   "text": "下側も同じように折る。",
    "image": "13.png",
    "animation": "13.mp4",
    "duration": 1900
@@ -162,7 +162,7 @@
   ]
  },
  "source": {
-  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
+  "commit": "94cf6aa44ce6a57cab650efb3d8bc8339932a87f",
   "modified": false
  }
 }

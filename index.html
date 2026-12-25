@@ -107,7 +107,13 @@ body {
 }
 .legend-swatch.front { background: #fff; }
 .legend-swatch.back  { background: var(--back-green); }
-.legend-swatch.line  { background: transparent; border: 1px dashed var(--fold-line); }
+/* 折り図の折り線。谷折りは破線、山折りは二点鎖線 */
+.legend-fold { width: 30px; height: 2px; }
+.legend-fold.val { background: repeating-linear-gradient(90deg, var(--fold-line) 0 5px, transparent 5px 8px); }
+.legend-fold.mtn {
+  background: repeating-linear-gradient(90deg, var(--fold-line) 0 9px, transparent 9px 11px,
+    var(--fold-line) 11px 13px, transparent 13px 15px, var(--fold-line) 15px 17px, transparent 17px 19px);
+}
 .legend-rule {
   width: 20px; height: 0;
   border-top: 2px solid currentColor;
@@ -828,7 +834,8 @@ function renderDetail(works, i, is3d) {
       '<div class="legend cp-legend">' +
         '<span class="legend-item"><span class="legend-swatch front"></span> 表面</span>' +
         '<span class="legend-item"><span class="legend-swatch back"></span> 裏面</span>' +
-        '<span class="legend-item"><span class="legend-swatch line"></span> 折り線</span>' +
+        '<span class="legend-item"><span class="legend-fold val"></span> 谷折りの線</span>' +
+        '<span class="legend-item"><span class="legend-fold mtn"></span> 山折りの線</span>' +
       '</div>' +
       '<a class="more-link" href="' + hashOf(w, is3d) + '/steps">工程を詳しく見る →</a>' +
     '</div>';
@@ -932,7 +939,8 @@ function renderSteps(works, i, is3d) {
           '<div class="legend cp-legend">' +
             '<span class="legend-item"><span class="legend-swatch front"></span> 表面</span>' +
             '<span class="legend-item"><span class="legend-swatch back"></span> 裏面</span>' +
-            '<span class="legend-item"><span class="legend-swatch line"></span> 折り線</span>' +
+            '<span class="legend-item"><span class="legend-fold val"></span> 谷折りの線</span>' +
+            '<span class="legend-item"><span class="legend-fold mtn"></span> 山折りの線</span>' +
           '</div>' +
         '</div>' +
         '<nav class="pager">' + back + '<span></span></nav>';
