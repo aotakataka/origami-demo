@@ -2,7 +2,7 @@
  "name": "balloon",
  "meta": {
   "input": "展開図\\balloon.opx",
-  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
+  "commit": "d7fea2c7c47faa1443ea85b4aaf179f47db4b932",
   "dirty": false,
   "model": 997,
   "model_mode": "fixed",
@@ -27,109 +27,77 @@
   {
    "n": 3,
    "label": "谷折り",
-   "text": "手前の1つだけ、角に合わせて右上へ折る。",
+   "text": "手前の1つだけ、中心線に合わせて右上へ折る。裏側も同じように折る。",
    "image": "03.png",
    "animation": "03.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 4,
    "label": "谷折り",
-   "text": "左へ折る。",
+   "text": "上側も同じように折る。裏側も同じように折る。",
    "image": "04.png",
    "animation": "04.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 5,
-   "label": "山折り",
-   "text": "中心線に合わせて後ろへ折る。",
+   "label": "谷折り",
+   "text": "中心線に合わせて左へ折る。裏側も同じように折る。",
    "image": "05.png",
    "animation": "05.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 6,
    "label": "谷折り",
-   "text": "手前の1つだけ、折り目に合わせて右下へ折る。",
+   "text": "上側も同じように折る。裏側も同じように折る。",
    "image": "06.png",
    "animation": "06.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 7,
    "label": "谷折り",
-   "text": "左へ折る。",
+   "text": "手前の1つだけ、中心線に合わせて上へ折る。裏側も同じように折る。",
    "image": "07.png",
    "animation": "07.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 8,
-   "label": "山折り",
-   "text": "角に合わせて後ろへ折る。",
+   "label": "谷折り",
+   "text": "上側も同じように折る。裏側も同じように折る。",
    "image": "08.png",
    "animation": "08.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 9,
-   "label": "山折り",
-   "text": "中心線に合わせて後ろへ折る。",
-   "image": "09.png",
-   "animation": "09.mp4",
-   "duration": 1900
+   "label": "折り筋をつける",
+   "text": "角を一度折り、折り筋をつけて戻す。",
+   "image": "09.png"
   },
   {
    "n": 10,
-   "label": "山折り",
-   "text": "上側も同じように後ろへ折る。",
+   "label": "差し込み折り",
+   "text": "折り筋を使って、折り返して、別の層のすき間へ差し込む。裏側も同じように折る。",
    "image": "10.png",
    "animation": "10.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 11,
-   "label": "谷折り",
-   "text": "手前の1つだけ、中心線に合わせて上へ折る。裏側も同じように折る。",
-   "image": "11.png",
-   "animation": "11.mp4",
-   "duration": 3800
+   "label": "折り筋をつける",
+   "text": "角を一度折り、折り筋をつけて戻す。",
+   "image": "11.png"
   },
   {
    "n": 12,
-   "label": "谷折り",
-   "text": "上側も同じように折る。裏側も同じように折る。",
+   "label": "差し込み折り",
+   "text": "折り筋を使って、折り返して、別の層のすき間へ差し込む。裏側も同じように折る。",
    "image": "12.png",
    "animation": "12.mp4",
-   "duration": 3800
-  },
-  {
-   "n": 13,
-   "label": "折り筋をつける",
-   "text": "角を一度折り、折り筋をつけて戻す。",
-   "image": "13.png"
-  },
-  {
-   "n": 14,
-   "label": "差し込み折り",
-   "text": "折り筋を使って、折り返して、別の層のすき間へ差し込む。裏側も同じように折る。",
-   "image": "14.png",
-   "animation": "14.mp4",
-   "duration": 3800
-  },
-  {
-   "n": 15,
-   "label": "折り筋をつける",
-   "text": "角を一度折り、折り筋をつけて戻す。",
-   "image": "15.png"
-  },
-  {
-   "n": 16,
-   "label": "差し込み折り",
-   "text": "折り筋を使って、折り返して、別の層のすき間へ差し込む。裏側も同じように折る。",
-   "image": "16.png",
-   "animation": "16.mp4",
    "duration": 3800
   },
   {
@@ -150,7 +118,7 @@
   ]
  },
  "source": {
-  "commit": "4b86a4744920dc155ea36272b3258fb8e7d48f06",
+  "commit": "d7fea2c7c47faa1443ea85b4aaf179f47db4b932",
   "modified": false
  }
 }
