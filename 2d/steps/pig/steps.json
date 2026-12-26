@@ -2,11 +2,11 @@
  "name": "pig",
  "meta": {
   "input": "展開図\\pig.opx",
-  "commit": "d5628f2b34f58214bf3a6dd5800ffdd163d76211",
+  "commit": "6dbd8ebcfabb55c68ba39a8127f074bfdbff1501",
   "dirty": false,
-  "model": 1,
+  "model": 109,
   "model_mode": "fixed",
-  "rotate": 0,
+  "rotate": 180,
   "fold_only": false
  },
  "steps": [
@@ -70,19 +70,19 @@
   },
   {
    "n": 9,
-   "label": "中割り折り",
-   "text": "間を開いて、内側へ折り込む。",
+   "label": "谷折り",
+   "text": "左下へ折る。裏側も同じように折る。",
    "image": "09.png",
    "animation": "09.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 10,
-   "label": "中割り折り",
-   "text": "間を開いて、内側へ折り込む。",
+   "label": "谷折り",
+   "text": "右側も同じように折る。裏側も同じように折る。",
    "image": "10.png",
    "animation": "10.mp4",
-   "duration": 1900
+   "duration": 3800
   },
   {
    "n": 11,
@@ -94,19 +94,11 @@
   },
   {
    "n": 12,
-   "label": "谷折り",
-   "text": "左下へ折る。裏側も同じように折る。",
+   "label": "中割り折り",
+   "text": "間を開いて、内側へ折り込む。",
    "image": "12.png",
    "animation": "12.mp4",
-   "duration": 3800
-  },
-  {
-   "n": 13,
-   "label": "谷折り",
-   "text": "右側も同じように折る。裏側も同じように折る。",
-   "image": "13.png",
-   "animation": "13.mp4",
-   "duration": 3800
+   "duration": 1900
   },
   {
    "n": null,
@@ -126,7 +118,7 @@
   ]
  },
  "source": {
-  "commit": "d5628f2b34f58214bf3a6dd5800ffdd163d76211",
+  "commit": "6dbd8ebcfabb55c68ba39a8127f074bfdbff1501",
   "modified": false
  }
 }
