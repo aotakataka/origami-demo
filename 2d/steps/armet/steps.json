@@ -2,7 +2,7 @@
  "name": "armet",
  "meta": {
   "input": "展開図\\armet.opx",
-  "commit": "b97e4d3a678ead69949ee2a682f999e647c1cc24",
+  "commit": "d5628f2b34f58214bf3a6dd5800ffdd163d76211",
   "dirty": false,
   "model": 25,
   "model_mode": "fixed",
@@ -35,7 +35,7 @@
   {
    "n": 4,
    "label": "山折り",
-   "text": "折り目に合わせて後ろへ折る。",
+   "text": "右側を後ろへ折る。",
    "image": "04.png",
    "animation": "04.mp4",
    "duration": 1900
@@ -114,7 +114,7 @@
   ]
  },
  "source": {
-  "commit": "b97e4d3a678ead69949ee2a682f999e647c1cc24",
+  "commit": "d5628f2b34f58214bf3a6dd5800ffdd163d76211",
   "modified": false
  }
 }
