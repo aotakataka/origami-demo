@@ -2,10 +2,10 @@
  "name": "flower",
  "meta": {
   "input": "展開図\\flower.opx",
-  "commit": "b97e4d3a678ead69949ee2a682f999e647c1cc24",
+  "commit": "4c39d96de291d665acc32202ce62fdc5dcdcf7cc",
   "dirty": false,
   "model": 1,
-  "model_mode": "interactive",
+  "model_mode": "fixed",
   "rotate": 0,
   "fold_only": false
  },
@@ -21,7 +21,7 @@
   {
    "n": 2,
    "label": "谷折り",
-   "text": "左上へ折る。",
+   "text": "左へ折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
@@ -29,9 +29,25 @@
   {
    "n": 3,
    "label": "谷折り",
-   "text": "右上へ折る。",
+   "text": "左側も同じように折る。",
    "image": "03.png",
    "animation": "03.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 4,
+   "label": "山折り",
+   "text": "右側を後ろへ折る。",
+   "image": "04.png",
+   "animation": "04.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 5,
+   "label": "山折り",
+   "text": "左側も同じように後ろへ折る。",
+   "image": "05.png",
+   "animation": "05.mp4",
    "duration": 1900
   },
   {
@@ -50,7 +66,7 @@
   ]
  },
  "source": {
-  "commit": "b97e4d3a678ead69949ee2a682f999e647c1cc24",
+  "commit": "4c39d96de291d665acc32202ce62fdc5dcdcf7cc",
   "modified": false
  }
 }
