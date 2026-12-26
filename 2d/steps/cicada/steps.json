@@ -2,9 +2,9 @@
  "name": "cicada",
  "meta": {
   "input": "展開図\\cicada.opx",
-  "commit": "b97e4d3a678ead69949ee2a682f999e647c1cc24",
+  "commit": "561cfd7260ced212131a5550c58c5a6e8b7bb443",
   "dirty": false,
-  "model": 10,
+  "model": 32,
   "model_mode": "fixed",
   "rotate": 0,
   "fold_only": false
@@ -21,7 +21,7 @@
   {
    "n": 2,
    "label": "谷折り",
-   "text": "中心線に合わせて左上へ折る。",
+   "text": "中心線に合わせて右上へ折る。",
    "image": "02.png",
    "animation": "02.mp4",
    "duration": 1900
@@ -29,7 +29,7 @@
   {
    "n": 3,
    "label": "谷折り",
-   "text": "左側も同じように折る。",
+   "text": "右側も同じように折る。",
    "image": "03.png",
    "animation": "03.mp4",
    "duration": 1900
@@ -45,7 +45,7 @@
   {
    "n": 5,
    "label": "谷折り",
-   "text": "左側も同じように折る。",
+   "text": "右側も同じように折る。",
    "image": "05.png",
    "animation": "05.mp4",
    "duration": 1900
@@ -68,8 +68,8 @@
   },
   {
    "n": 8,
-   "label": "山折り",
-   "text": "右上側を後ろへ折る。",
+   "label": "谷折り",
+   "text": "下へ折り下げる。",
    "image": "08.png",
    "animation": "08.mp4",
    "duration": 1900
@@ -77,9 +77,17 @@
   {
    "n": 9,
    "label": "山折り",
-   "text": "左側も同じように後ろへ折る。",
+   "text": "左側を後ろへ折る。",
    "image": "09.png",
    "animation": "09.mp4",
+   "duration": 1900
+  },
+  {
+   "n": 10,
+   "label": "山折り",
+   "text": "右側も同じように後ろへ折る。",
+   "image": "10.png",
+   "animation": "10.mp4",
    "duration": 1900
   },
   {
@@ -100,7 +108,7 @@
   ]
  },
  "source": {
-  "commit": "b97e4d3a678ead69949ee2a682f999e647c1cc24",
+  "commit": "561cfd7260ced212131a5550c58c5a6e8b7bb443",
   "modified": false
  }
 }
